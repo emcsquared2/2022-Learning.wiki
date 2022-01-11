@@ -73,4 +73,53 @@ throw new Error('Remove this statement and implement this function');
 ```
 
 I completed this task successfully but I'm still unsure about what the throw new Error bit means.  I think it's just part of how it's tested in npm.
-I had a look at community solutions and some seemed quite challenging to understand.  I know that I need more practice on array methods and objects.  I will practice these more over time using codewars.
+I had a look at community solutions and some seemed quite challenging to understand.  I know that I need more practice on array methods and objects.  I will practice these more over time using different resources.
+
+***
+
+### Udacity (Object Orientated JavaScript - Free Course)
+#### Takeaway learning
+There are two ways to create objects in JS
+```js
+// Using literal notation:
+
+const myObject = {};
+
+// Using the Object() constructor function:
+
+const myObject = new Object();
+```
+
+Objects in JavaScript are passed by reference, if we make changes to that reference, we're actually directly modifying the original object itself
+
+```js
+let originalObject = {
+  favoriteColor: 'red'
+};
+
+function setToBlue(object) {
+  object.favoriteColor = 'blue';
+}
+
+setToBlue(originalObject);
+
+originalObject.favoriteColor;
+// 'blue'
+```
+
+Whereas if you just pass a primitive data type into a function, it creates a copy and not a reference...
+
+```js
+function changeToEight(n) {
+  n = 8; // whatever n was, it is now 8... but only in this function!
+}
+
+let n = 7;
+
+changeToEight(n);
+
+console.log(n);
+// 7
+```
+
+The primitive is not affected outside of the function.  Hence the output is 7 due to the global varialbe setting n to 7
