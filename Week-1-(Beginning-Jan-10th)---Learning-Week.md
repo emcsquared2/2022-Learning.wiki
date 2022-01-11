@@ -36,7 +36,8 @@ if (smoothieHas('kale') || smoothieHas('spinach')){
 ***
 
 ### Codewars Exercise (Level 8)
-Create a function that takes an integer as an argument and returns "Even" for even numbers or "Odd" for odd numbers.
+_Create a function that takes an integer as an argument and returns "Even" for even numbers or "Odd" for odd numbers._
+
 #### My Solution
 
 ```js 
@@ -56,7 +57,8 @@ _- has 5 as a factor, add 'Plang' to the result._
 _- has 7 as a factor, add 'Plong' to the result._
 _- _does not_ have any of 3, 5, or 7 as a factor, the result should be the digits of the number._
 
-####My solution
+#### My solution
+
 ```js
 export const convert = (num) => {
 let str = '';
