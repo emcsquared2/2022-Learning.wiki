@@ -44,3 +44,31 @@ const even_or_odd = num => num%2===0 ? "Even":"Odd";
 ```
 
 I found this very easy
+
+***
+### Exercism
+_Your task is to convert a number into a string that contains raindrop sounds corresponding to certain potential factors. A factor is a number that evenly divides into another number, leaving no remainder. The simplest way to test if a one number is a factor of another is to use the [modulo operation](https://en.wikipedia.org/wiki/Modulo_operation)._
+
+_The rules of `raindrops` are that if a given number:_
+
+_- has 3 as a factor, add 'Pling' to the result._
+_- has 5 as a factor, add 'Plang' to the result._
+_- has 7 as a factor, add 'Plong' to the result._
+_- _does not_ have any of 3, 5, or 7 as a factor, the result should be the digits of the number._
+
+My solution
+```js
+export const convert = (num) => {
+let str = '';
+ 
+str += num%3===0 ? 'Pling': '';
+str += num%5===0 ? 'Plang': '';
+str += num%7===0 ? 'Plong': '';
+return str === ''? num.toString() : str;
+
+throw new Error('Remove this statement and implement this function');
+};
+```
+
+I completed this task successfully but I'm still unsure about what the throw new Error bit means.  I think it's just part of how it's tested in npm.
+I had a look at community solutions and some seemed quite challenging to understand.  I know that I need more practice on array methods and objects.  I will practice these more over time using codewars.
