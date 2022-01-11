@@ -122,4 +122,6 @@ console.log(n);
 // 7
 ```
 
-The primitive is not affected outside of the function.  Hence the output is 7 due to the global varialbe setting n to 7
+The primitive is not affected outside of the function.  Hence the output is 7 due to the global varialbe setting n to 7.
+
+In the same way if you set assign an object to a new variable e.g. objectCopy = objectOriginal  any changes you make to the copy will also affec the original.
