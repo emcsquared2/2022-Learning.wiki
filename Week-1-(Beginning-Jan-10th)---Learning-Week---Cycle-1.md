@@ -166,3 +166,25 @@ i.e. pigeon = myBird
 
 pigeon === myBird
 //returns TRUE
+
+***
+## Code Signal
+You are given a two-digit integer n. Return the sum of its digits.
+### My Solutions
+```js
+
+//For an accumulation of any number of digits)
+function solution(n) {
+    return n.toString().split('').reduce((accum, curr)=> +accum + +curr, 0)
+    }
+
+//For 2 digits only
+function solution(n) {
+        return +n.toString()[0] + +n.toString()[1] 
+        }
+
+//Community solution.  V.clever!
+
+function solution(n) {
+    return n%10 + Math.floor(n/10)
+}
