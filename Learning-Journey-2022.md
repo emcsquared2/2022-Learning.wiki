@@ -1,4 +1,4 @@
-# Welcome to the 2022-Learning wiki!
+## Welcome to the 2022-Learning wiki!
 
 ### Week 1 - Week beginning 10th Jan
 
