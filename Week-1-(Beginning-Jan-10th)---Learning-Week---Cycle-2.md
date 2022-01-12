@@ -15,8 +15,8 @@
 
 #### Takeaway learning 
 
-
 ***
+
 
 ### Codewars Exercise (Level 8)
 
@@ -24,9 +24,8 @@
 #### My Solution
 
 
-
-
 ***
+
 ### JS Practice
 
 
@@ -34,9 +33,13 @@
 
 
 
-
-
 ***
 
 ### Udacity (Object Orientated JavaScript - Free Course)
 #### Takeaway learning
+
+***
+
+## Code Signal
+
+### My Solutions
