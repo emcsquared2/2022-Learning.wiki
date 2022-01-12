@@ -122,6 +122,47 @@ console.log(n);
 // 7
 ```
 
-The primitive is not affected outside of the function.  Hence the output is 7 due to the global varialbe setting n to 7.
+The primitive is not affected outside of the function.  Hence the output is 7 due to the global variable setting n to 7.
 
-In the same way if you set assign an object to a new variable e.g. objectCopy = objectOriginal  any changes you make to the copy will also affec the original.
+In the same way if you set assign an object to a new variable e.g. objectCopy = objectOriginal  any changes you make to the copy will also affect the original.
+
+Another example when
+```js 
+let string = 'orange';
+
+function changeToApple(string) {
+  string = 'apple';
+}
+
+changeToApple(string);
+
+console.log(string);
+// OUTPUT 'orange'
+```
+Any changes made to it inside a function effectively creates a copy local to that function, and does not affect the primitive outside of that function (immutable)
+The opposite is true for properties within an object....
+```js
+const oven = {
+  type: 'clay',
+  temperature: 400
+};
+```
+
+```js
+const newOven = oven;
+
+newOven.temperature += 50;
+```
+This will change the mutable object property of the oven object to 450.
+
+
+Comparing Objects
+
+To identical objects stored in different variables e.g. pigeon and parrot
+pigeon === parrot
+//returns FALSE
+This is because the expression will only return true when comparing two references to exactly the same object.
+i.e. pigeon = myBird
+
+pigeon === myBird
+//returns TRUE
