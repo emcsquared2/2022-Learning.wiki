@@ -178,6 +178,16 @@ function solution(n) {
     return n.toString().split('').reduce((accum, curr)=> +accum + +curr, 0)
     }
 
+//I can do this just using a loop instead of the array method...
+function solution(n){
+    let sum = 0;
+    arr = n.toString().split('')
+    for (let i=0; i < arr.length; i++){
+        sum+= +arr[i]
+    }
+    return sum
+}
+
 //For 2 digits only
 function solution(n) {
         return +n.toString()[0] + +n.toString()[1] 
