@@ -32,12 +32,18 @@ unshift on at the star arr.unshift('FirstPlace')<br>
 ***
 
 
-### Codewars Exercise (Level 8)
+### Codewars Exercise (Level 8) Grasshopper - Object syntax debug 
 
 
 #### My Solution
+I debugged the code constaining nested objects<br>
+#### Takeaway learning
+When you next an object in another object you don't use an equal sign.  Just use a colon as below
 
-
+```js 
+var rooms = {
+  first: {
+```
 ***
 
 ### JS Practice
