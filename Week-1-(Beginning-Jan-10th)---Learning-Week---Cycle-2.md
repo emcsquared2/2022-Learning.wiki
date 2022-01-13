@@ -1,6 +1,6 @@
 ## Week 1 (Beginning Jan 10th)   Learning Week   Cycle 2
 
-### Craig and Dave vid - OCR GCSE J277 Playlist
+### GCSE Computer Science
 The use of basic string manipulation <br>
 Basic file handling operations
 
