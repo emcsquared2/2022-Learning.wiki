@@ -96,6 +96,50 @@ console.log(x)  //ReferenceError: glob is not defined
 var y = null;
 console.log(y); // null
 ```
+### JS Practice
+Now I have watched Professor Steve's video, I understand this better.  There is a bit extra added on in the JS Practice...<br>
+Optional chaining using the '?'
+
+```js
+const obj = {
+  address: {
+    street: 'Trincomalee Highway',
+    city: 'Batticaloa',
+  },
+};
+
+obj.address.zipCode;
+// => undefined
+
+obj.residence.street;
+// => TypeError: Cannot read property 'street' of undefined
+
+obj.residence?.street;
+// => undefined
+
+//JavaScript only tries to access the nested key if the parent was not `null` or `undefined`.
+
+Nullish Coalescing
+let amount = 0;
+amount = amount ?? 6;
+
+console.log(amount)  // 6
+
+// If to the left of the ?? is null or undefined then it returns the value on the right (6)
+//If not then return the value to the left instead
+
+let amount = 0;
+amount = amount ?? 6;
+
+console.log(amount) // 0  (because amount to the left is defined as 0
+
+var amount;
+amount = amount ?? 'hello';
+console.log(amount) // hello
+
+```
+### JS Practice
+
 
 #### My solution
 
