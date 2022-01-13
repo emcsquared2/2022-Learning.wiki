@@ -1,7 +1,6 @@
 ## Week 1 (Beginning Jan 10th)   Learning Week   Cycle 2
 
-### Craig and Dave vid 
-
+### GCSE Computer Science
 
 
 #### Takeaway learning 
