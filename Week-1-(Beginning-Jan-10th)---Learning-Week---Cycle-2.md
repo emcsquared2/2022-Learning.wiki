@@ -47,7 +47,55 @@ var rooms = {
 ***
 
 ### JS Practice
+The next exercise in the JS track is about "null" and "undefined".  It's a somewhat confusing explanation so will look at a Professor Steve Video for help....
+### Professor Steve
+Null and Undefined
+#### Takeaway learning
+Null and undefined are falsy values <br>
+Null is something that you put inside a variable to say that there is nothing there - empty, void <br>
+Undefined is the lack of something being set
 
+```js
+console.log(typeof null);   //object
+console.log(typeof undefined);   //undefined
+
+console.log(null===undefined)  //false
+// (=== is object equivalency i.e. are these two the same object?)
+console.log(null==undefined)    //true
+// (== is the value equivlalent?  i.e. both truthy or both falsy?)
+
+
+var x ;
+console.log(x);  //undefined
+
+function abc(){  
+
+};
+console.log(abc())   //undefined
+
+
+function abc(){  
+return null
+};
+console.log(abc())   //null
+
+
+//If an object exists but a property doesn't e.g.
+var x = global.blah;
+
+console.log(x)  // undefined
+
+//If an object doesn't exist
+var x = glob.blah;
+
+console.log(x)  //ReferenceError: glob is not defined
+
+
+//Finally.  Null can be used intentionally
+
+var y = null;
+console.log(y); // null
+```
 
 #### My solution
 
