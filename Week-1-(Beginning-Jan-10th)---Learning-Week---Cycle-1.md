@@ -1,6 +1,6 @@
 ## Week 1 (Beginning Jan 10th)   Learning Week   Cycle 1
 
-### Craig and Dave vid 
+### GCSE Computer Science 
 https://www.youtube.com/watch?v=oQAQNKomako&list=PLCiOXwirraUAEhj4TUjMxYm4593B2dUPF&index=68
 Data Types and Casting
 #### Takeaway learning 
