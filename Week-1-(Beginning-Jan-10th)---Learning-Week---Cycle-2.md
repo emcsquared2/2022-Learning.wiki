@@ -139,17 +139,79 @@ console.log(amount) // hello
 
 ```
 ### JS Practice
-
+This practice exercise felt tough but was really good practice.  I probably spent too much time playing and trying to work everything out on my own.  The community solutions were vital to help me with the nullish coalescing bit.
 
 #### My solution
+There's a lot of code and explanation for this exercise so not worth pasting all.
+
+```js
+After a while, you get feedback from the employees that they want the ticket status to be easier to understand at the first glance.
+They only want to see either the name of the visitor or that the ticket is invalid.
+
+Write a function `simpleTicketStatus` that accepts the same arguments as `ticketStatus` in task 3.
+This function only returns one of two different results.
+
+- the name of the visitor if the ticket was sold
+- `'invalid ticket !!!'` if the ticket was not sold yet or the identifier was not found in the tracking object
+
+```javascript
+const tickets = {
+  '0H2AZ123': null,
+  '23LA9T41': 'Verena Nardi',
+};
+
+ticketStatus(tickets, '23LA9T41');
+// => 'Verena Nardi'
+
+ticketStatus(tickets, '0H2AZ123');
+// => 'invalid ticket !!!'
+
+ticketStatus(tickets, 'RE90VAW7');
+// => 'invalid ticket !!!'
 
 
 
+//SOLUTION
+
+export function simpleTicketStatus(tickets, ticketId) {
+  
+  return tickets[ticketId] ?? "invalid ticket !!!"
+  
+  /*
+  //My original solution
+
+  for (let id in tickets){
+    if(tickets[ticketId] === undefined || tickets[ticketId] === null){
+    return "invalid ticket !!!"
+  } else if (id === ticketId){
+    return `${tickets[ticketId]}`
+      } 
+  }*/
+
+
+  throw new Error('Please implement the simpleTicketStatus function.');
+}
+
+
+//Last question...
+
+Due to new legal requirements, newly created visitor objects now also contain detailed information on the "General Terms & Conditions" (GTC) that the user agreed to.
+You can see an example of the new visitor object below.
+
+The cashiers of the amusement park now need to check whether a visitor needs to sign a new version of the GTC.
+For this, implement a function `gtcVersion` that accepts a visitor object as an argument and returns the GTC version if it is available.
+If the version information is not available, nothing should be returned.
+
+SOLUTION
+function gtcVersion(visitor) {
+
+  return visitor.gtc?.version
+}
+```
 ***
 
 ### Udacity (Object Orientated JavaScript - Free Course)
 #### Takeaway learning
-
 ***
 
 ## Code Signal
