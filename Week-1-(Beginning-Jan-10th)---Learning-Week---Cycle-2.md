@@ -211,7 +211,43 @@ function gtcVersion(visitor) {
 ***
 
 ### Udacity (Object Orientated JavaScript - Free Course)
+Invoking Object Methods
 #### Takeaway learning
+You can name a function as an object method but it's not essential e.g.
+```js
+const greeter = {
+  greet: function sayHello() {
+    console.log('Hello!');
+  }
+};
+```
+It is still invoked in the same way as an anonymous function...
+```js
+greeter.greet();
+
+// 'Hello!'
+```
+Good recap of the .this keyword which allows us to access the properties of the object that it is called on.<br>
+It can be used to access and mutate properties within the object.
+
+```js
+/*
+
+Create an object called `chameleon` with two properties:
+
+1. `color`, whose value is initially set to 'green' or 'pink'
+2. `changeColor`, a function which changes `chameleon`'s `color` to 'pink'
+    if it is 'green', or to 'green' if it is 'pink'
+
+*/
+
+const chameleon = {
+    color: 'green',
+    changeColor: function(){
+     this.color = 'pink';   
+    }
+};
+```
 ***
 
 ## Code Signal
