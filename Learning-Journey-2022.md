@@ -9,3 +9,5 @@
 
 
 ### Week 2
+
+[Cycle 3 - Week 2 (Beginning Jan 17th)](https://github.com/emcsquared2/2022-Learning/wiki/Week-2-(beginning-17th-January)---Cycle-3---Covid-strikes-again!---Homeschooling-this-week)
