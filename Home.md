@@ -1,1 +1,1 @@
-Welcome to the 2022-Learning wiki!
+[Welcome to my 2022 Learning Wiki!](https://github.com/emcsquared2/2022-Learning/wiki/Learning-Journey-2022)
