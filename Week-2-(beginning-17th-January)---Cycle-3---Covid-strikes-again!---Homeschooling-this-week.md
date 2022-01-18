@@ -23,26 +23,105 @@ return +nineStr;
 
 ***
 ### GCSE Computer Science
-
+The use of records to store data
 
 #### Takeaway learning 
-
+The contents of variables can be copied from the RAM (temporary and volatile memory) to the permanent memory in a txt file.  The program can use the data again later.<br>
+Simple text files are useful for small amounts of data storage when a program is not running e.g. a game configuration file.<br>
+Structured data and records can also be loaded and stored in arrays or lists.  Access to the data stored in RAM is fast.  Only one computer can access at a time.<br>
+Exernal databases are used to store large volumes of data and can be manipulated using database languages such as SQL. Many users can access the data at the same time.<br>
+Data in databases is stored records and each record contains a number of fields.  Each field can have it's own data type.
 
 ***
 
 ### MIMO mobile app
-
-
+ES6 Template Literals <br>
+Classes
 #### Takeaway learning
+When calling a function with a string literal argument you can leave out the brackets and just use the back ticks
+
+```js
+const likedBy = person =>{
+return `Movie liked by: ${person}`;
+}
+console.log(likedBy`hellen`)
+```
+<br>
+<br>
+Classes<br>
+Classes are data structures we use as templates to create similar objects e.g. books for a library. <br>
+
+```js
+//Create a new class called Book (the Book name has a capital letter)
+class Book {
+};
+
+//To create a new object, the class needs a method called constructor().  This sets the property values for new objects.
+class Book {
+constructor(){
+}
+};
+
+//To set the values of the new object we send parameters to the constructor method 
+class Book {
+constructor(author, title){
+}
+};
+
+//To create a new object property we need to use this keyword
+class Book {
+constructor(author, title){
+  this.author = author; //this.author creates the property author which is set to the parameter value author that will be passed in
+  this.title = title;  
+}
+};
+
+//To use the class we declare a new variable
+var book1 = new Book("Leo Tolstoy", "War and Peace");
+
+console.log(book1);
+//OUTPUT Book { author: 'Leo Tolstoy', title: 'War and Peace' }
 
 ***
 
 ### Professor Steve
-
-
-
+Manipulating and Sorting Arrays
 #### Takeaway learning 
+.splice method (starting indice, number of elements to delete, replacing elements)
+```js
+const fruit = ["banana", "lemon", "apple", "orange"];
 
+fruit.splice(1,2,"plum","mango")
+
+console.log(fruit)
+```
+Sorting Arrays<br>
+.reverse method
+```js
+const fruit = ["banana", "lemon", "apple", "orange"];
+
+fruit.reverse()
+console.log(fruit)
+//OUTPUT [ 'orange', 'apple', 'lemon', 'banana']
+```
+.sort method
+```js
+const fruit = ["banana", "lemon", "apple", "orange"];
+fruit.sort()
+
+console.log(fruit)
+//OUTPUT [ 'apple', 'banana', 'lemon', 'orange' ]
+```
+Finding the position of an item in an Array
+```js
+const fruit = ["banana", "lemon", "apple", "orange", "lemon"];
+
+console.log(fruit.indexOf("lemon"));
+console.log(fruit.lastIndexOf("lemon"));
+
+//OUTPUT 1
+//OUTPUT 4
+```
 ***
 
 
