@@ -81,7 +81,7 @@ var book1 = new Book("Leo Tolstoy", "War and Peace");
 
 console.log(book1);
 //OUTPUT Book { author: 'Leo Tolstoy', title: 'War and Peace' }
-
+```
 ***
 
 ### Professor Steve
