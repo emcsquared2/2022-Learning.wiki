@@ -126,10 +126,35 @@ console.log(fruit.lastIndexOf("lemon"));
 
 
 ### Codewars Exercise (Level 8)
-
+Convert number to reversed array of digits.<br>
+Really happy with the speed at which I can get these done now.  This time a year ago this would have been painful.
 
 #### My Solution
+```js
+// I had to quickly google how to convert an integer to a string but otherwise this felt very straight forward.
 
+function digitize(n) {
+    return n.toString().split("").map(e => +e).reverse()
+  }
+
+
+//A couple of other solutions with slight variations...
+
+function digitize(n){
+  return (n + '').split('').map(Number).reverse();
+}
+
+function digitize(n) {
+  return String(n).split('').map(Number).reverse()
+}
+
+
+//Refreshed my memory of getting the syntax correct when not using the arrow function in the .map function...
+
+function digitize(n) {
+    return n.toString().split("").map(function(e) { return +e}).reverse()
+  }
+```
 
 ***
 
