@@ -196,6 +196,10 @@ function classify(n){
     console.log(classify(28))
 
 ```
+Further feedback to only use 2 conditionals instead of 3.  So I used ternary operator and cut it down...
+```js
+ return sum===n ? "perfect": (sum<n ? "deficient": "abundant") 
+```
 ***
 
 ### Udacity (Object Orientated JavaScript - Free Course)
