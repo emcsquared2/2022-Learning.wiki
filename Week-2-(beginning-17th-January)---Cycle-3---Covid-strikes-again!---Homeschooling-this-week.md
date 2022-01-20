@@ -164,7 +164,7 @@ Nicomachus' (60 - 120 CE) classification scheme for positive integers.
 
 #### My solution
 This was a really great exercise. <br> The algorithm itself was fairly straight forward but using the CLI and trying to work out what was going on with the testing was a challenge.<br>
-It kept skipping some of the tests so I wasn't sure if I had done something wrong. <br> And also it was the first time I had to pay attention to where the throw new Error ('bla bla bla') should sit. <br> I decided to put in my first mentoring request which was really helpful. <br>  I got a hint which meant if I went into the test file and changed xtest to test it would not skip the test and actually run it. <br> I was also encouraged to factor our a separate function which I named aliquotSum instead of doing everything all in one big function.<br> The reason for this was given in a really helpful video about abstraction.
+It kept skipping some of the tests so I wasn't sure if I had done something wrong. <br> And also it was the first time I had to pay attention to where the throw new Error ('bla bla bla') should sit. <br> I decided to put in my first mentoring request which was really helpful. <br>  I got a hint which meant if I went into the test file and changed xtest to test it would not skip the test and actually run it. <br> I was also encouraged to factor out a separate function which I named aliquotSum instead of doing everything all in one big function.<br> The reason for this was given in a really helpful video about abstraction.
 
 ```js
 function aliquotSum(n){
