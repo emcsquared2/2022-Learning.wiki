@@ -200,6 +200,18 @@ Further feedback to only use 2 conditionals instead of 3.  So I used ternary ope
 ```js
  return sum===n ? "perfect": (sum<n ? "deficient": "abundant") 
 ```
+
+Further feedback about making the code easy to read for others and thinking about how a human would think about things normally.
+
+```js
+if (sum>n){
+        return "abundant";
+    } else if(sum<n){
+        return "deficient";
+    } else {
+        return "perfect";
+    } 
+```
 ***
 
 ### Udacity (Object Orientated JavaScript - Free Course)
