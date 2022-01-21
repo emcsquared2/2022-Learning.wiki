@@ -212,6 +212,39 @@ if (sum>n){
         return "perfect";
     } 
 ```
+
+Further feedback about not running unnecessary code if the n<1 condition is not met.<br>
+This has been super helpful because I've gone through a phase of learning new concepts and have forgotten about neatness, readability and efficiency.<br> I will definitely reflect on these things and look to implement going forward.
+
+```js
+function aliquotSum(n){
+    let sum = 0;
+        for (let i=1; i<n; i++){
+            if (n%i === 0){
+                sum += i;
+            }
+        };
+        return sum
+    };
+
+export const classify = (n) => {
+
+if (n<1) {
+  throw new Error('Classification is only possible for natural numbers.');
+}
+
+let sum = aliquotSum(n);
+
+if (sum>n){
+    return "abundant";
+} else if (sum<n){
+    return "deficient";
+} else {
+    return "perfect";
+} 
+};
+```
+
 ***
 
 ### Udacity (Object Orientated JavaScript - Free Course)
