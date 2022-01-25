@@ -301,7 +301,8 @@ window.currentlyEating === currentlyEating
 // false!
 ```
 Global Functions are Methods on window
-``js
+
+```js
 function learnSomethingNew() {
   window.open('https://www.udacity.com/');
 }
@@ -309,6 +310,7 @@ function learnSomethingNew() {
 window.learnSomethingNew === learnSomethingNew
 // true
 ```
+
 Avoid Globals
 * Tight coupling e.g. global variables being changed could interfere with functions that rely on them if not updated.
 * Name Collisions: A name collision occurs when two (or more) functions depend on a variable with the same name.
@@ -321,6 +323,6 @@ Determine how many pieces of candy will be eaten by all the children together. I
 #### My Solutions
 Too easy!
 
-``js
+```js
 const solution = (n, m)=> m - m%n;
 ```
