@@ -1,4 +1,4 @@
-## Week 3 (Beginning Jan 24th)   Learning Week   Cycle 3
+## Week 3 (Beginning Jan 24th)   Learning Week   Cycle 4
 
 ### GCSE Computer Science
 
