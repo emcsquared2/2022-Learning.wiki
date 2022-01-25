@@ -320,6 +320,7 @@ They want to eat as much candy as they can, but each child must eat exactly the 
 Determine how many pieces of candy will be eaten by all the children together. Individual pieces of candy cannot be split.
 #### My Solutions
 Too easy!
+
 ``js
 const solution = (n, m)=> m - m%n;
 ```
