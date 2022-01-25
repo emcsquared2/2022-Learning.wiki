@@ -245,6 +245,41 @@ if (sum>n){
 };
 ```
 
+Final iteration to tidy up tabs and spacing
+```js
+//The purpose of this code is to determine if a number is abundant, defiicient or a perfect number.
+//The aliquotSum function takes all the factors of a given number (n) and adds them up in the sum variable 
+//(excluding the number itself) 
+function aliquotSum(n){
+  let sum = 0;
+    for (let i=1; i<n; i++){
+        if (n%i === 0){
+            sum += i;
+        }
+    };
+    return sum;
+};
+
+//The number (n) must be greater than or equal to 1.
+export const classify = (n) => {
+if (n<1) {
+  throw new Error('Classification is only possible for natural numbers.');
+}
+
+//If the sum of the factors is greater than the number itself it is said to be abundant.
+//If the sum is less than n, it will be deficient.
+//Equal to is a perfect number
+let sum = aliquotSum(n);
+
+if (sum>n){
+    return "abundant";
+} else if (sum<n){
+    return "deficient";
+} else {
+    return "perfect";
+} 
+};
+```
 ***
 
 ### Udacity (Object Orientated JavaScript - Free Course)
