@@ -13,11 +13,29 @@ The basic commands include:<br>
 ***
 
 ### MIMO mobile app
-
-
+#####Methods in Classes 
 
 #### Takeaway learning
+Adding a method in a class is like creating a regular function without the word "function"<br>
+```js
+class VirtualPet{
+ constructor(name) {
+   this.name = name
+ }
 
+ eat() {
+ console.log("nom nom");
+ }
+}
+
+//create a new object
+var pet = new VirtualPet("Tom");
+pet.eat();
+//OUTPUT "nom nom"
+```
+#####Instances
+#### Takeaway learning
+Every time we create an object from a class we are creating an "instance" of that class.
 ***
 
 ### Professor Steve
