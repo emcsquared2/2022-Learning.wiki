@@ -1,4 +1,4 @@
-## Week 2 (Beginning Jan 17th)   Learning Week   Cycle 3
+## Week 2 & 3 (Beginning Jan 17th)   Learning Week   Cycle 3
 
 I won't get as much done this week because of homeschooling but want to grab an hour a day if I can to keep me learning.
 ## Code Signal
