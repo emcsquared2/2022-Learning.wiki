@@ -284,7 +284,34 @@ if (sum>n){
 
 ### Udacity (Object Orientated JavaScript - Free Course)
 #### Takeaway learning
+When a regular function is invoked, the value of "this" is the global "window" object.<br>
+The window object is provided by the browser and is not part of the JavaScript language or specification.<br>
+Every variable declaration that is made at the global level (outside of a function) automatically becomes a property on the window object!<br>
+```js
+var currentlyEating = 'ice cream';
 
+window.currentlyEating === currentlyEating
+// true
+```
+Only declaring variables with the var keyword will add them to the window object. If you declare a variable outside of a function with either let or const, it will not be added as a property to the window object.
+``js
+let currentlyEating = 'ice cream';
+
+window.currentlyEating === currentlyEating 
+// false!
+```
+Global Functions are Methods on window
+``js
+function learnSomethingNew() {
+  window.open('https://www.udacity.com/');
+}
+
+window.learnSomethingNew === learnSomethingNew
+// true
+```
+Avoid Globals
+* Tight coupling e.g. global variables being changed could interfere with functions that rely on them if not updated.
+* Name Collisions: A name collision occurs when two (or more) functions depend on a variable with the same name.
 ***
 
 ## Code Signal
