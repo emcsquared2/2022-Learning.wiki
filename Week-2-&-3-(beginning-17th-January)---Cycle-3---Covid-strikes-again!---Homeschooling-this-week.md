@@ -315,5 +315,11 @@ Avoid Globals
 ***
 
 ## Code Signal
-
+n children have got m pieces of candy. <br>
+They want to eat as much candy as they can, but each child must eat exactly the same amount of candy as any other child.<br> 
+Determine how many pieces of candy will be eaten by all the children together. Individual pieces of candy cannot be split.
 #### My Solutions
+Too easy!
+``js
+const solution = (n, m)=> m - m%n;
+```
