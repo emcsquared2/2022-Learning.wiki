@@ -39,11 +39,12 @@ Every time we create an object from a class we are creating an "instance" of tha
 ***
 
 ### Professor Steve
-
+Playing with Objects
 
 
 #### Takeaway learning 
-
+Objects are lists like arrays except instead of being numbered they have labels.<br>
+Revision of object properties
 ***
 
 
