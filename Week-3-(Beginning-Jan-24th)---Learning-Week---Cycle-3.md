@@ -55,7 +55,7 @@ In this simple assignment you are given a number and have to make it negative. B
 ```js
 const makeNegative = (num) => num>0 ? -num: num;
 ```
-I did see anohther solution but I'm not sure about it because it returns a negative 0 value.<br>
+I did see another solution but I'm not sure about it because it returns a negative 0 value.<br>
 Still it is a good learning point around the Absolute value Math function.
 ```js
 function makeNegative(num) {
