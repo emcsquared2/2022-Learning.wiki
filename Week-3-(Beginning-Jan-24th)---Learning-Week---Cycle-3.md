@@ -49,11 +49,19 @@ Revision of object properties
 
 
 ### Codewars Exercise (Level 8)
-
+In this simple assignment you are given a number and have to make it negative. But maybe the number is already negative?
 
 #### My Solution
-
-
+```js
+const makeNegative = (num) => num>0 ? -num: num;
+```
+I did see anohther solution but I'm not sure about it because it returns a negative 0 value.<br>
+Still it is a good learning point around the Absolute value Math function.
+```js
+function makeNegative(num) {
+    return -Math.abs(num);
+  }
+```
 ***
 
 ### JS Practice
