@@ -113,8 +113,40 @@ console.log(series1.slices(3))
 ***
 
 ### Udacity (Object Orientated JavaScript - Free Course)
+Object.keys() and Object.values() Methods
 #### Takeaway learning
+So to start with I wanted to see if I could freestyle using a for loop and get the keys and values:
+```js
+const mealPlanner = {
+breakfast: "cereal",
+lunch: "sandwich",
+dinner:"fish and chips"
+};
 
+const keyArray = [];
+
+for (key in mealPlanner){
+  keyArray.push(key);
+};
+
+console.log(keyArray);
+//OUPUT [ 'breakfast', 'lunch', 'dinner' ]
+
+const valueArray = [];
+
+for (key in mealPlanner){
+  valueArray.push(mealPlanner[key])
+};
+
+console.log(valueArray);
+//OUTPUT [ 'cereal', 'sandwich', 'fish and chips' ]
+```
+I'm really pleased that I can write these bits of code now with no trouble at all and correct myself as I go.<br>
+The equivalent using the Object Method is...
+```js
+console.log(Object.keys(mealPlanner));
+console.log(Object.values(mealPlanner));
+```
 ***
 
 ## Code Signal
