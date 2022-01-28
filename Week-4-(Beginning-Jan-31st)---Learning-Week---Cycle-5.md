@@ -1,4 +1,4 @@
-## Week 4 (Beginning Jan 31st)   Learning Week   Cycle 4
+## Week 4 (Beginning Jan 31st)   Learning Week   Cycle 5
 
 ### GCSE Computer Science
 
