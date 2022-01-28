@@ -150,5 +150,26 @@ console.log(Object.values(mealPlanner));
 ***
 
 ## Code Signal
-
+Given a divisor and a bound, find the largest integer N such that:<br>
+N is divisible by divisor. N is less than or equal to bound. N is greater than 0. <br>
 #### My Solutions
+```js
+function solution(divisor, bound) {
+  let int = 0;
+
+  for (let i=bound; i>1; i--){
+   if (i%divisor===0){
+       int = i;
+       break;
+   };   
+  };
+  return int;
+};
+```
+I've realised I have done a very convoluted way of solving this!!<br>
+A much simpler version...
+```js
+function solution(divisor, bound) {
+return bound - (bound % divisor);
+}
+```
