@@ -18,4 +18,4 @@
 
 ### Week 4
 
-[Cycle 4 - Week 4 (Beginning 31st Jan)](https://github.com/emcsquared2/2022-Learning/wiki/Week-4-(Beginning-Jan-31st)---Learning-Week---Cycle-5)
+[Cycle 5 - Week 4 (Beginning 31st Jan)](https://github.com/emcsquared2/2022-Learning/wiki/Week-4-(Beginning-Jan-31st)---Learning-Week---Cycle-5)
