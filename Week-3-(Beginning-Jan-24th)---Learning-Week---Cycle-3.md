@@ -107,6 +107,7 @@ const series1 = new Series('12345')
 console.log(series1)
 console.log(series1.slices(3))
 
+//OUTPUT [ [ 1, 2, 3 ], [ 2, 3, 4 ], [ 3, 4, 5 ] ]
 ```
 
 ***
