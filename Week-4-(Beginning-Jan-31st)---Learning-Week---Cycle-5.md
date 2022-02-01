@@ -101,11 +101,31 @@ console.log("BYE".isUpperCase())
 ***
 
 ### JS Practice
+Determine if a word or phrase is an isogram.
 
+An isogram (also known as a "nonpattern word") is a word or phrase without a repeating letter, however spaces and hyphens are allowed to appear multiple times.
 
 #### My solution
+```js
+const isIsogram = str => {
+  const string = str.toLowerCase();
+  let isIsogram = true;
 
+  for (let i=0; i<string.length; i++){
+     for (let j=i+1; j<string.length; j++){
+        if (string[i]===string[j] && string[i] !=='-' && string[i] !==' '){
+          isIsogram = false;
+          break;
+      };
+    };
+  };
+  return isIsogram
+};
 
+```
+This took me a little while longer than I would have liked, mainly because I had stuck the return statement within the second for loop by accident.<br>
+Carefully thinking throught the nested for loop is not the most intuitive concept in the world the world but it's definitely becoming easier the more I do.<br>
+No help required on this one.
 
 ***
 
