@@ -125,10 +125,91 @@ const isIsogram = str => {
 ```
 This took me a little while longer than I would have liked, mainly because I had stuck the return statement within the second for loop by accident.<br>
 Carefully thinking throught the nested for loop is not the most intuitive concept in the world the world but it's definitely becoming easier the more I do.<br>
-No help required on this one.
+No help required on this one.<br>
+
+Looking at the community solutions there are lots of answers including Isogram.prototype in the answer.<br>
+I'm going to prof Steve for help...<br>
 
 ***
+### Professor Steve
+Introduction to Prototypes in JS
 
+### Takeaway learning
+```js
+const obj1 = {
+  prop1 : ()=> console.log("hello prop1")
+};
+
+const obj2 = {
+  prop2 : ()=> console.log("hello prop2")
+};
+
+obj1.prop1()
+//OUTPUT hello prop1
+
+//If we want obj1 to use something else as it's prototype i.e obj2
+//Then we use the setPrototype method
+Object.setPrototypeOf(obj1, obj2)
+
+//now we can call the obj2 function on the obj1 because it is using the obj2 prototype
+obj1.prop2()
+//OUTPUT hello prop2
+
+//It doesn't lose it's own properties
+obj1.prop1()
+//OUTPUT hello prop1
+
+
+//we can call a for loop on obj 1 to list all its properties
+
+for (let prop in obj1){
+   console.log(prop);
+};
+//OUTPUT prop1, prop2
+
+
+//To access the prototype of obj1 we use the Object.getPrototypeOf method
+console.log(Object.getPrototypeOf(obj1))
+//OUTPUT { prop2: [Function: prop2] }
+
+//We can call the prop2 function on the prototype of obj1 (which is obj2 because we set it that way)
+Object.getPrototypeOf(obj1).prop2()
+//OUTPUT is "hello prop2"
+
+
+//To access the own properties of obj1 and not it's prototype
+console.log(Object.getOwnPropertyNames(obj1))
+//OUTPUT [ 'prop1' ]
+
+//Or we can get the own property names of the prototyp of obj1 i.e the ownproperty names of obj2 ie "prop2"
+console.log(Object.getOwnPropertyNames(Object.getPrototypeOf(obj1)))
+//OUTPUT [ 'prop2' ]
+
+//Or if we go up the chain and get the own properties of the prototype of obj2
+console.log(Object.getOwnPropertyNames(Object.getPrototypeOf(obj2)))
+//OUTPUT  
+/*[
+  'constructor',
+  '__defineGetter__',
+  '__defineSetter__',
+  'hasOwnProperty',
+  '__lookupGetter__',
+  '__lookupSetter__',
+  'isPrototypeOf',
+  'propertyIsEnumerable',
+  'toString',
+  'valueOf',
+  '__proto__',
+  'toLocaleString'
+]
+*/
+
+//At the top of the chain is null...
+console.log((Object.getPrototypeOf(Object.getPrototypeOf(obj2))))
+//OUTPUT null
+```
+
+***
 ### Udacity (Object Orientated JavaScript - Free Course)
 #### Takeaway learning
 
