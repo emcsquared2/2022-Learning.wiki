@@ -135,7 +135,7 @@ I'm going to prof Steve for help...<br>
 Introduction to Prototypes in JS<br>
 JS is a prototype based language<br>
 In JS when you create an object, you automatically get a prototype object<br>
-### Takeaway learning
+#### Takeaway learning
 ```js
 const obj1 = {
   prop1 : ()=> console.log("hello prop1")
