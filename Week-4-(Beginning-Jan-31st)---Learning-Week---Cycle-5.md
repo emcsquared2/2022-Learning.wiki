@@ -212,8 +212,76 @@ console.log((Object.getPrototypeOf(Object.getPrototypeOf(obj2))))
 
 ***
 ### Udacity (Object Orientated JavaScript - Free Course)
+Functions at Runtime<br>
+First Class Functions
 #### Takeaway learning
+Functions in JS are first-class because they....<br>
+1. Can be stored as a variable
+2. Can be passed as an argument into another function
+3. Can return it from a function
 
+So a first class function means it has equal status in that programming language as the other data structures<br><br>
+
+My own revision on different ways to declare functions...
+```js
+//FUNCTION EXPRESSION (ANONYMOUS function saved to the variable myFunction)
+const myFunction = function(name){
+  console.log(`Hello ${name}`)
+}
+
+myFunction("David")
+
+
+//FUNCTION EXPRESSION (NAMED function saved to the variable myFunction2)
+//I don't fully understand the use for the naming yet, something to do with debugging and scope
+const myFunction2 = function nameFunction(name){
+  console.log(`Hello ${name}`)
+}
+myFunction2("Betty")
+
+
+
+//FUNCTION EXPRESSION using ES6 arrow notation
+const myFunction3 = name => console.log(`Hello ${name}`)
+
+myFunction3("Brian")
+
+
+
+//Function Declaration
+function myFunction4(name){
+  console.log(`Hello ${name}`) 
+}
+
+myFunction4("Charlie")
+
+```
+<br><br>
+Functions are first order objects...
+```js
+function myFunction4(name){
+  console.log(`Hello ${name}`) 
+}
+
+console.log(myFunction4.length)
+//OUTPUT 1 as it has 1 parameter
+
+console.log(myFunction4.name)
+//OUTPUT myFunction4
+
+console.log(Object.getOwnPropertyNames(myFunction4))
+//OUTPUT [ 'length', 'name', 'arguments', 'caller', 'prototype' ]
+
+//The property names of the object prototype. Interesting
+console.log(Object.getOwnPropertyNames(Object.getPrototypeOf(myFunction4)))
+//OUTPUT [
+  'length',      'name',
+  'arguments',   'caller',
+  'constructor', 'apply',
+  'bind',        'call',
+  'toString'
+]
+```
 ***
 
 ## Code Signal
