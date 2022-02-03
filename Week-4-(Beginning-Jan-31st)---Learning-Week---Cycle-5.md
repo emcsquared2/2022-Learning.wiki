@@ -282,14 +282,14 @@ console.log(Object.getOwnPropertyNames(Object.getPrototypeOf(myFunction4)))
   'toString'
 ]
 ```
-###Higher Order Functions
+### Higher Order Functions
 Functions are first-class functions so we can return a function from another function.<br>
 This is called a higher-order function.<br>
 
-###Invoking vs calling
+### Invoking vs calling
 The tutorial gave an example using the terms calling and invoking. I want to understand the difference...<br>
 
-###W3 schools article
+### W3 schools article
 
 Invoking a JavaScript Function
 * The code inside a function is not executed when the function is **defined.**
