@@ -318,6 +318,9 @@ function myFunction(a, b) {
 window.myFunction(10, 2);    // Will also return 20
 //Works in e.g. Google dev tool in the browser but does not work in VSCode 
 ```
+Not quite sure on the difference still but will move on and see if I get it later on!
+
+### Back to the Udacity... 
 ```js
 //A function expression that is anonymous
 //The function is saved to the variable returnsAFunction
