@@ -306,7 +306,7 @@ function myFunction(a, b) {
 }
 myFunction(10, 2);           // Will return 20
 ```
-The function above doesn not belong to any object but "belongs" to the default global object i.e. the html page.<br>
+The function above does not belong to any object but "belongs" to the default global object i.e. the html page.<br>
 In a browser, the page object is the browser window.  The function above automatically becomes a window function.<br>
 **This is a common way to invoke a JS function but not very good practice.**<br>
 **Global variables, methods or functions can easily create name conflicts and bugs in the global object.**<br>
@@ -318,8 +318,51 @@ function myFunction(a, b) {
 window.myFunction(10, 2);    // Will also return 20
 //Works in e.g. Google dev tool in the browser but does not work in VSCode 
 ```
+```js
+//A function expression that is anonymous
+//The function is saved to the variable returnsAFunction
+//Inside the function another anonymous function is defined
+//So the return value of returnsAFunction is the second anonymous function
+const returnsAFunction = function() {
+  return function () {
+    console.log("Hello from inside a function")
+  }
+}
+
+//Console.log the variable
+console.log(returnsAFunction)
+//OUTPUT [Function: returnsAFunction]
+
+console.log(returnsAFunction())
+//OUTPUT [Function (anonymous)]
+
+//Calling the returnsAFunction - First brackets () - Invoke the anonymous function second ()
+returnsAFunction()()
+//OUTPUT 'Hello from inside a function'
+
+//Invoke the anonymous function in the returnsAFunction function and save it to another variable
+const newFunction = returnsAFunction()
+
+console.log(newFunction)
+//OUTPUT [Function (anonymous)]
+
+newFunction()
+//OUTPUT 'Hello from inside a function'
 
 
+// Me playing around!
+const returnsAFunction2 = function() {
+  return function () {
+    return function(){
+    console.log("Hello from a function inside a function inside a function");
+    };
+  };
+};
+
+returnsAFunction2()()()
+
+//OUTPUT 'Hello from a function inside a function inside a function'
+```
 ***
 
 ## Code Signal
