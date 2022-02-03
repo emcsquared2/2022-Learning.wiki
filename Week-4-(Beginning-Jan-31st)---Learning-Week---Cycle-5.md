@@ -282,6 +282,44 @@ console.log(Object.getOwnPropertyNames(Object.getPrototypeOf(myFunction4)))
   'toString'
 ]
 ```
+###Higher Order Functions
+Functions are first-class functions so we can return a function from another function.<br>
+This is called a higher-order function.<br>
+
+###Invoking vs calling
+The tutorial gave an example using the terms calling and invoking. I want to understand the difference...<br>
+
+###W3 schools article
+
+Invoking a JavaScript Function
+* The code inside a function is not executed when the function is **defined.**
+* The code inside a function is executed when the function is **invoked.**
+* It is common to use the term "call a function" instead of "invoke a function".
+* It is also common to say "call upon a function", "start a function", or "execute a function".
+* A JavaScript function can be **invoked** without being called.
+
+
+### Invoking a Function as a Function
+```js
+function myFunction(a, b) {
+  return a * b;
+}
+myFunction(10, 2);           // Will return 20
+```
+The function above doesn not belong to any object but "belongs" to the default global object i.e. the html page.<br>
+In a browser, the page object is the browser window.  The function above automatically becomes a window function.<br>
+**This is a common way to invoke a JS function but not very good practice.**<br>
+**Global variables, methods or functions can easily create name conflicts and bugs in the global object.**<br>
+myFunction and window.myFunction() is the same function
+```js
+function myFunction(a, b) {
+  return a * b;
+}
+window.myFunction(10, 2);    // Will also return 20
+//Works in e.g. Google dev tool in the browser but does not work in VSCode 
+```
+
+
 ***
 
 ## Code Signal
