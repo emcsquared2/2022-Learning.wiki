@@ -18,6 +18,19 @@ There are two main types of subprograms
 Extending Classes (inheritance)
 
 #### Takeaway learning
+To inherit features from a class we use the **extends** keyword in the class definition...
+
+```js
+class Animal = {
+  constructor(name) {
+     this.name = name;
+  }
+ }
+
+class Dog extends Animal {
+}
+```
+Dog becomes a subclass of the Animal class(superclass).
 
 ***
 
