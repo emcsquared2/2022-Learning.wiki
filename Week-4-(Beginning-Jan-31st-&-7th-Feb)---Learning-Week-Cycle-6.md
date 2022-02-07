@@ -35,11 +35,37 @@ Dog becomes a subclass of the Animal class(superclass).
 ***
 
 ### Professor Steve
-
+for...in Loops
 
 
 #### Takeaway learning 
+```js
+for (let prop in object){
+console.log(prop)
+}
+//OUTPUT lists the keys
 
+for (let prop in object){
+console.log(object[prop])
+}
+//OUTPUT lists the values
+//NOTE we cannot use object.prop or object["prop"] because we are only using prop as a variable
+//prop is the container to hold each of the values instead of i as the counter in an array for loop
+
+```
+Can also use the for...in loop in Arrays
+```js
+for (animal in arr){
+  console.log("At index", animal, "we have", arr[animal])
+ }
+
+//OUTPUT 
+//At index 0 we have cat
+//At index 1 we have Dog
+//At index 2 we have snake
+
+ //OR console.log(`At index ${animal} we have ${arr[animal]}`)
+``` 
 ***
 
 
