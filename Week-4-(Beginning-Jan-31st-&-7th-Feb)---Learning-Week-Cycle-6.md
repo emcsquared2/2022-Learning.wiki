@@ -106,11 +106,65 @@ do {
 
 
 ### Codewars Exercise (Level 8)
-
+You have to do God's job. <br>
+The creation method must return an array of length 2 containing objects (representing Adam and Eve).<br>
+The first object in the array should be an instance of the class Man.<br> 
+The second should be an instance of the class Woman. <br>
+Both objects have to be subclasses of Human. <br>
+Your job is to implement the Human, Man and Woman classes.<br>
 
 #### My Solution
+This was pretty tricky for a level 8 and I wasn't super clear on the question.<br>
+After spending a while on it....
+```js
+class Human {
+  constructor(name){
+    this.name = name
+  }
+};
+
+class Man extends Human{
+};
+
+class Woman extends Human{
+};
+
+var newMan = new Man("Adam");
+var newWoman = new Woman("Eve");
+
+const humans = []
+
+class God {
+  static create (){
+  humans.push(newMan);
+  humans.push(newWoman);
+  return humans
+  }
+};
+
+console.log(God.create())
+//OUTPUT [ Man { name: 'Adam' }, Woman { name: 'Eve' } ]
+```
+Hurray but not quite <br>
+It didn't pass.  I think it probaly should have done but anyway.<br><br>
+A better solution...
+
+```js
+class Human {};
+class Man extends Human{};
+class Woman extends Human{};
 
 
+class God {
+  static create (){
+    return [new Man, new Woman]
+};
+};
+
+console.log(God.create())
+
+//OUTPUT [ Man {}, Woman {} ]
+```
 ***
 
 ### JS Practice
