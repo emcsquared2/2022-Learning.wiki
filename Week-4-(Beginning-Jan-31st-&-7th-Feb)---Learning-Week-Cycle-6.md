@@ -88,7 +88,6 @@ while( total < 30){
 30
 */
 
-```
 
 let total = 30;
 do {
