@@ -36,7 +36,7 @@ Dog becomes a subclass of the Animal class(superclass).
 
 ### Professor Steve
 for...in Loops
-
+While and Do...While Loops
 
 #### Takeaway learning 
 ```js
@@ -66,6 +66,27 @@ for (animal in arr){
 
  //OR console.log(`At index ${animal} we have ${arr[animal]}`)
 ``` 
+
+```js
+
+let total = 0;
+
+while( total < 30){
+   total += Math.floor(Math.random() * 5) + 1
+   console.log(total)
+}
+
+/*OUTPUT
+3
+8
+10
+15
+18
+21
+23
+28
+30
+*/
 ***
 
 
