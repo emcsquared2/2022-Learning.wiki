@@ -87,6 +87,21 @@ while( total < 30){
 28
 30
 */
+
+```
+
+let total = 30;
+do {
+   total += Math.floor(Math.random() * 5) + 1
+   console.log(total)
+} while( total < 30)
+  
+//OUTPUT 
+//33
+
+// The do bit always happens once
+
+```
 ***
 
 
