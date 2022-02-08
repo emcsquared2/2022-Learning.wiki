@@ -208,8 +208,7 @@ let timestamp2 = today.valueOf();    //instance method (because we created an in
 log(timestamp2)
 //OUTPUT 1644314548298
 ```
-
-
+Can also use unary method + to convert a Date into a timestamp. Stick the plus in front of the date variable or new Date()
 
 ***
 ### Udacity (Object Orientated JavaScript - Free Course)
