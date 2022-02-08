@@ -170,16 +170,51 @@ console.log(God.create())
 ***
 
 ### JS Practice
+Instructions
+Given a moment, determine the moment that would be after a gigasecond has passed.
 
+A gigasecond is 10^9 (1,000,000,000) seconds.
+
+Notes
+The input and output of the gigasecond function is of type Date.
 
 #### My solution
+I quickly learnt that I didn't really understand the ins and outs of the Date() object and timestamp.<br>
+Professor!
+
+***
+### Professor Steve
+#### TIMESTAMPS
+Date.now()   vs   date.valueOf()<br>
+In JS timestamp is the number of milliseconds past since January 1, 1970 12:00:00 <br>
+#### Date Object
+The parent object (built in JS object - not the class) has a method called now.
+```js
+let timestamp1 = Date.now()  //class method or static method or prototype method
+log(timestamp1);
+//OUTPUT 1644313169049
+```
+If you have a date object and you've used the constructor method, you get the current time on the computer.
+```js
+let today = new Date();
+log(today)
+//OUTPUT 2022-02-08T09:45:29.931Z
+```
+Since we have an instance of the Date object, we can extract the current timestamp from it.
+
+```js
+let today = new Date();
+let timestamp2 = today.valueOf();    //instance method (because we created an instance of the date and asked it for the timestamp)
+log(timestamp2)
+//OUTPUT 1644314548298
+```
 
 
 
 ***
-
 ### Udacity (Object Orientated JavaScript - Free Course)
 #### Takeaway learning
+
 
 ***
 
