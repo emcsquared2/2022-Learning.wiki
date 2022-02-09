@@ -186,8 +186,8 @@ Professor!
 ### Professor Steve
 #### TIMESTAMPS
 Date.now()   vs   date.valueOf()<br>
-In JS timestamp is the number of milliseconds past since January 1, 1970 12:00:00 <br>
-#### Date Object
+In JS timestamp is the number of milliseconds past since January 1, 1970 12:00:00 <br><br>
+
 The parent object (built in JS object - not the class) has a method called now.
 ```js
 let timestamp1 = Date.now()  //class method or static method or prototype method
@@ -208,8 +208,52 @@ let timestamp2 = today.valueOf();    //instance method (because we created an in
 log(timestamp2)
 //OUTPUT 1644314548298
 ```
-Can also use unary method + to convert a Date into a timestamp. Stick the plus in front of the date variable or new Date()
+Can also use unary method + to convert a Date into a timestamp. Stick the plus in front of the date variable or new Date()<br>
 
+#### Date Object
+```js
+let log = console.log;
+
+let d = new Date(1600000000000);
+//The time stamp that was 1.6 trillion milliseconds from the Unix Epoch
+log(d)
+// 2020-09-13T12:26:40.000Z
+
+let str = '20 July 2010'
+let d1 = new Date(str);
+log(d1)
+//2010-07-19T23:00:00.000Z
+//No time was provided
+//This has been converted from where I am locally to a UTC value
+//This is the same as GMT which is why it hasn't change because my computer is in the UK.
+
+let d2 = new Date(2017, 0, 1, 12, 30, 0, 123)
+log(d2)
+
+//2017-01-01T12:30:00.123Z
+//If this was a foreign computer abroad it would show a time difference
+```
+
+```js
+
+let d = new Date();
+
+//SET METHODS
+d.setFullYear(2020)
+log(d)
+//OUTPUT 2020-02-08T21:25:58.296Z
+
+//Other set methods setMinutes(), setMonth(), setDate()
+
+//GET METHODS
+
+let t = d.getMinutes();
+log(t)
+// 28
+//other get methods same as set methods i.e. getMonth, getDate
+//But also in addtion...
+
+```
 ***
 ### Udacity (Object Orientated JavaScript - Free Course)
 #### Takeaway learning
