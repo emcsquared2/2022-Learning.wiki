@@ -302,7 +302,7 @@ const gigasecond = (moment) => {
   let addGs = +moment + (1000000000*1000)
   return new Date(addGs)
 };
-
+//can also use moment.valueOf()
 
 console.log(gigasecond(new Date(Date.UTC(2011, 3, 25))))
 
@@ -316,6 +316,8 @@ const gigasecond = (moment) => {
   let addGs = +moment + (Math.pow(10,9)*1000)
   return new Date(addGs)
 };
+
+//can also use moment.valueOf()
 ```
 Next recommended improvement...<br>
 Consider extracting the GIGASECOND number into a constant:<br>
@@ -326,6 +328,8 @@ const gigasecond = (moment) => {
   let addGs = +moment + gsInMinutes;
   return new Date(addGs)
 };
+
+//can also use moment.valueOf()
 
 ```
 ***
