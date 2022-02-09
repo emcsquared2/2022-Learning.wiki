@@ -298,12 +298,13 @@ Given a moment, determine the moment that would be after a gigasecond has passed
 Got it right first time!<br>
 
 ```js
-export const gigasecond = (moment) => {
+const gigasecond = (moment) => {
   let addGs = +moment + (1000000000*1000)
   return new Date(addGs)
 };
 
-//can also use moment.valueOf()
+
+console.log(gigasecond(new Date(Date.UTC(2011, 3, 25))))
 ```
 ***
 ### Udacity (Object Orientated JavaScript - Free Course)
