@@ -341,7 +341,42 @@ const gigasecond = (moment) => {
 
 ***
 
-## Code Signal
+### Code Signal
+Using the bike's timer, calculate the current time. Return an answer as the sum of digits that the digital timer in the format hh:mm would show.<br>
+
+For n = 808, the output should be
+solution(n) = 14.<br>
+
+808 minutes mean that it's 13:28 now, so the answer should be 1 + 3 + 2 + 8 = 14.<br>
 
 #### My Solutions
+```js
+function solution(n) {
+let sum = 0;
+let numString = "";
+const hoursStr = "" + Math.floor(n/60);
+const minutesStr = "" + n%60;
+numString += hoursStr + minutesStr;
 
+for(char of numString){
+  sum += +char;
+};
+
+ return sum;
+};
+
+console.log(solution(808))
+```
+
+A more efficient way of doing this without having to convert from strings to integers is to remember that<br>
+you can get the first digit of a number by dividing by 10 and rounding down<br>
+
+```js
+function solution(n) {
+  const hours = Math.floor(n/60);
+  const minutes = n%60;
+  return Math.floor(hours/10) + hours%10 + Math.floor(minutes/10) + minutes%10
+  };
+  
+  console.log(solution(808))
+```
