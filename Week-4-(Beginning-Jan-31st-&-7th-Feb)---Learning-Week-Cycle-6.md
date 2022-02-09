@@ -317,7 +317,17 @@ const gigasecond = (moment) => {
   return new Date(addGs)
 };
 ```
+Next recommended improvement...<br>
+Consider extracting the GIGASECOND number into a constant:<br>
+```js
+const gsInMinutes = (Math.pow(10,9)*1000);
 
+const gigasecond = (moment) => {
+  let addGs = +moment + gsInMinutes;
+  return new Date(addGs)
+};
+
+```
 ***
 
 ### Udacity (Object Orientated JavaScript - Free Course)
