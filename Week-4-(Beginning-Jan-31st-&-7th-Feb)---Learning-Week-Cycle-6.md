@@ -253,6 +253,39 @@ log(t)
 //other get methods same as set methods i.e. getMonth, getDate
 //But also in addtion...
 
+log(d.toDateString())
+//Sun Feb 09 2020
+
+log(d.toTimeString())
+//08:34:09 GMT+0000 (Greenwich Mean Time)
+
+log(d.toISOString())
+//2020-02-09T08:35:13.800Z
+
+log(d.toJSON())
+//Date for use in JSON
+//2020-02-09T08:36:17.178Z
+```
+
+```js
+#### Different Time Zones
+log(d.toLocaleString())
+// 09/02/2020, 09:09:15
+
+
+log(d.toLocaleString('en-US'))
+// 2/9/2020, 9:08:48 AM
+
+
+log(d.toLocaleString('en-GB'))
+// 09/02/2020, 09:10:50
+
+log(d.toLocaleString('ko-KR'))
+// 2020. 2. 9. 오전 9:11:24
+
+
+log(d.toLocaleString('ar-EG'))
+// ٩‏/٢‏/٢٠٢٠ ٩:١٢:٣٤
 ```
 ***
 ### Udacity (Object Orientated JavaScript - Free Course)
