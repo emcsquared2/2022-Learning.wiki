@@ -265,6 +265,10 @@ log(d.toISOString())
 log(d.toJSON())
 //Date for use in JSON
 //2020-02-09T08:36:17.178Z
+
+log(d.toUTCString())
+// Sun, 09 Feb 2020 09:14:52 GMT
+
 ```
 
 ```js
