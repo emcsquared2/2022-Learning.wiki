@@ -291,6 +291,20 @@ log(d.toLocaleString('ko-KR'))
 log(d.toLocaleString('ar-EG'))
 // ٩‏/٢‏/٢٠٢٠ ٩:١٢:٣٤
 ```
+
+### BACK TO JS Practice!
+Instructions<br>
+Given a moment, determine the moment that would be after a gigasecond has passed.<br>
+Got it right first time!<br>
+
+```js
+export const gigasecond = (moment) => {
+  let addGs = +moment + (1000000000*1000)
+  return new Date(addGs)
+};
+
+//can also use moment.valueOf()
+```
 ***
 ### Udacity (Object Orientated JavaScript - Free Course)
 #### Takeaway learning
