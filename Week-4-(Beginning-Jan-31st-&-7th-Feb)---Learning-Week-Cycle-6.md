@@ -305,9 +305,23 @@ const gigasecond = (moment) => {
 
 
 console.log(gigasecond(new Date(Date.UTC(2011, 3, 25))))
+
+// 2043-01-01T01:46:40.000Z
 ```
+
+Recommended improvement...<br>
+Rewrite the literal 1000000000*1000 using Math.pow or 10 ** n in order to make its value easier to comprehend.
+```js
+const gigasecond = (moment) => {
+  let addGs = +moment + (Math.pow(10,9)*1000)
+  return new Date(addGs)
+};
+```
+
 ***
+
 ### Udacity (Object Orientated JavaScript - Free Course)
+
 #### Takeaway learning
 
 
