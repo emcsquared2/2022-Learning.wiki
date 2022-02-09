@@ -337,8 +337,81 @@ const gigasecond = (moment) => {
 ### Udacity (Object Orientated JavaScript - Free Course)
 
 #### Takeaway learning
+##### Callback Functions
+A function that takes other functions as arguments (and/or returns a function, <br>
+as we learned in the previous section) is known as a higher-order function. <br>
+A function that is passed as an argument into another function is called a callback function.
+
+```js
+function callAndAdd(n , callbackFunction){
+  return n + callbackFunction();
+}
+
+function returnsThree() {
+  return 3;  
+}
+
+console.log(callAndAdd(2 , returnsThree))
+//OUTPUT is 5
+
+//We are invoking callAndAdd and passing the integer 2 and the callback function into it
+```
+
+```js
+function each(array, callback) {
+  for (let i = 0; i < array.length; i++) {
+    if (callback(array[i])) {
+      console.log(array[i]);
+    }
+  }
+}
+
+function isPositive(n) {
+  return n > 0;
+};
+
+console.log(each([-1,-4,3,9,-8],isPositive))
+
+//OUTPUT
+//3
+//9
+//undefined
+```
+
+#### Array methods as Callback Functions
+```js
+[1, 5, 2, 4, 6, 3].forEach(function logIfOdd(n) {
+  if (n % 2 !== 0) {
+    console.log(n);
+  }
+});
+
+//The above uses a function declaration
+//It's common to use an anonymous function...
+
+[1, 5, 2, 4, 6, 3].forEach(function (n) {
+  if (n % 2 !== 0) {
+    console.log(n);
+  }
+});
+
+//or using arrow notation...
+
+[1, 5, 2, 4, 6, 3].forEach(n => {
+  if (n % 2 !== 0) {
+    console.log(n);
+  }
+});
 
 
+//Or just pass in the function name
+function logIfOdd(n) {
+  if (n % 2 !== 0) {
+    console.log(n);
+  }
+}
+[1, 5, 2, 4, 6, 3].forEach(logIfOdd) 
+```
 ***
 
 ### Code Signal
