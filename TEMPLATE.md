@@ -49,3 +49,12 @@
 ## Code Signal
 
 #### My Solutions
+
+
+***
+
+### Professor Steve
+
+
+
+#### Takeaway learning 
