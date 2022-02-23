@@ -1,5 +1,7 @@
 ## Welcome to my 2022-Learning wiki!
 
+### LEARNING WEEKS
+
 ### Week 1 
 
 [Cycle 1 - Week 1 (Beginning Jan 10th)](https://github.com/emcsquared2/2022-Learning/wiki/Week-1-(Beginning-Jan-10th)---Learning-Week---Cycle-1)
@@ -20,6 +22,8 @@
 
 [Cycle 5 - Week 4 (Beginning 31st Jan)](https://github.com/emcsquared2/2022-Learning/wiki/Week-4-(Beginning-Jan-31st)---Learning-Week---Cycle-5)<br><br>
 [Cycle 6 - Week 4/5 (Beginning 31st & 7th) ](https://github.com/emcsquared2/2022-Learning/wiki/Week-4-(Beginning-Jan-31st-&-7th-Feb)---Learning-Week-Cycle-6)
+
+### PROJECT WEEKS
 
 ### Week 5
 [Cycle 1 - Week 5 (Beginning Mon 21st Feb)](https://github.com/emcsquared2/2022-Learning/wiki/Week-5-(Beginning-Jan-21st)---Project-Week-1)
