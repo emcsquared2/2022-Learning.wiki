@@ -36,5 +36,21 @@ h1{
 
 Height is the height of the content area box
 
+```
+### Display vs Visibility
 
+```css
+  .class{
+        visibility: hidden;
+}
+/*does the same as: 
+color: rgba (0,0,0,0);
+opacity: 0;
+*/       
+
+This is different from 
+     .class{
+     display: none;
+} 
+/* in this case the block disappears and everything underneath shifts up */
 ```
