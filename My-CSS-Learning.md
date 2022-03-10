@@ -12,3 +12,5 @@ p{
   border: 10px solid red /*we specify color*/
   margin: 30px /* Always transparent. When margin overlaps top and bottom, the largest is what gets applied*/
 ```
+
+Every element has these 3 layers around them. Padding, Margin, Border
