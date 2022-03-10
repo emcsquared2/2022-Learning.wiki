@@ -3,8 +3,12 @@
 
 ### CSS Box Model
 
-```css
+```CSS
+/*The height and width of an element is the content area
+Outside that is Padding, Margin, Border*/
+
 p{
   padding 20px; /*same bg color as content area*/
-  border
+  border: 10px solid red /*we specify color*/
+  margin: 30px /* Always transparent. When margin overlaps top and bottom, the largest is what gets applied*/
 ```
