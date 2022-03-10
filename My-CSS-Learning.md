@@ -29,6 +29,12 @@ html{
 h1{
     font-size: 3rem; 
 /*this is 20px (root element) x 3 = 60px*/
+    line-height: 2 
+/*Using just a number then multiplies the font-size by that number i.e. 60px x 2 */
 }
+/* Target number for line height is 1.5-1.6 ish can go down to 1.2 and up to 2ish */
+
+Height is the height of the content area box
+
 
 ```
