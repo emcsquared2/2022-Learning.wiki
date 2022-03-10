@@ -14,3 +14,21 @@ p{
 ```
 
 Every element has these 3 layers around them. Padding, Margin, Border
+
+
+### CSS Height Vs Line height
+Line height in a paragraph sets the height of each line.<br>
+The height property sets the height of the entire element.
+
+```CSS 
+html{
+     font-size: 20px;
+}
+/*html here is the root element*/
+
+h1{
+    font-size: 3rem; 
+/*this is 20px (root element) x 3 = 60px*/
+}
+
+```
