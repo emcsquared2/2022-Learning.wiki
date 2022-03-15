@@ -95,6 +95,18 @@ How to get to this?...<br>
 text-shadow: 2px /*horizontal*/ 2px /*vertical*/ 4px /*blur radius*/ #bada55 /*color*/;
  
 /*To add a second shadow, use comma and do another one*/ 
+
+text-shadow: 2px 2px 4px #bada55, -2px -2px 2px red ;
+/*Negative values move shadow right and up*/
 ```
 
 #### Note if there are spaces between properties you are applying all the values, if there are commas between then you are picking from a list, but if you have both then you are applying multiple sets
+
+### box-Shadow and Hover
+Same as text shadow
+
+h1:hover{
+   box-shadow: 2px 2px 4px rgba(0,0,0,0.5)
+}
+
+/*Shadow that appears when hover over happens.  Original disappears*/
