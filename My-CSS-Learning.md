@@ -1,5 +1,6 @@
 ## My CSS Learning
 ### Professor Steve videos
+https://www.youtube.com/watch?v=KFKScNHa-8M&list=PLyuRouwmQCjl4wTSNbb8RTKZuyMhoIxBe&index=1
 
 ### CSS Box Model
 
@@ -110,3 +111,16 @@ h1:hover{
 }
 
 /*Shadow that appears when hover over happens.  Original disappears*/
+
+### Border shorthand
+border: 1rem solid olive <br>
+This is shorthand for border-width border-color and border-style<br>
+Also have border-left-color:green, border-left-style: dashed and border-left-width: 5px<br>
+Also border-top:none; 
+
+### Border radius
+border-radius:20px; adds curve to all 4 corners <br>
+border-radius: 20px 40px opposite corners <br>
+border-radius: 10px 20px 30px 40px all different <br> <br>
+border-radius: 20px / 100px;  This does all for corners and each time the box is 20px wide and 100px tall from which to draw the circle
+border-radius: 20px 30px 40px 50px / 100px 200px first(20px) and third(40px) get height of 100px and the other two get 200px
