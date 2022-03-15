@@ -75,4 +75,11 @@ clear:left;
 }
 /*clear left = drop text below things that are floated left in the box above 
 i.e. bottom line of the image above if the image in the element above is too big for the text content box*/
+
+/* can use both for right or left*/
 ```
+![image](https://user-images.githubusercontent.com/72265437/158354496-ccf69d49-3ee5-4249-aacc-42414de85899.png)
+
+How to get to this?...
+![image](https://user-images.githubusercontent.com/72265437/158354735-e1bee43c-abfc-40e8-b8b7-76b792b46b91.png)
+
