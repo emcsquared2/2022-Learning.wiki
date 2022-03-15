@@ -84,3 +84,18 @@ Here we see the image has been floated right and spills out the bottom of the te
 How to get to this?...<br>
 ![image](https://user-images.githubusercontent.com/72265437/158354735-e1bee43c-abfc-40e8-b8b7-76b792b46b91.png)
 
+```css
+.two{
+  background-color: gold;
+  overflow: auto;
+}
+```
+### Text Shadow
+```css
+text-shadow: 2px /*horizontal*/ 2px /*vertical*/ 4px /*blur radius*/ #bada55 /*color*/;
+ 
+/*To add a second shadow, use comma and do another one*/ 
+```
+
+#### Note if there are spaces between properties you are applying all the values, <br>
+#### if there are commas between then you are picking from a list, but if you have both then you are applying multiple sets
