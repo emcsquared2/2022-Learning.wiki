@@ -54,3 +54,25 @@ This is different from
 } 
 /* in this case the block disappears and everything underneath shifts up */
 ```
+
+### Float and Clear
+Images are inline elements like anchor tags (as opposed to block)
+```css
+.one img{
+float:left;
+}
+/*wraps text around the image*/
+
+.one img{
+float:left;
+margin-right: 3rem;
+margin-bottom: 1rem;
+}
+/*Adding space around the image*/
+
+.two {
+clear:left;
+}
+/*clear left = drop text below things that are floated left in the box above 
+i.e. bottom line of the image above if the image in the element above is too big for the text content box*/
+```
