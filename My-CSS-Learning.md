@@ -97,5 +97,4 @@ text-shadow: 2px /*horizontal*/ 2px /*vertical*/ 4px /*blur radius*/ #bada55 /*c
 /*To add a second shadow, use comma and do another one*/ 
 ```
 
-#### Note if there are spaces between properties you are applying all the values, <br>
-#### if there are commas between then you are picking from a list, but if you have both then you are applying multiple sets
+#### Note if there are spaces between properties you are applying all the values, if there are commas between then you are picking from a list, but if you have both then you are applying multiple sets
