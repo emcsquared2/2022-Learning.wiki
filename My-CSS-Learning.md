@@ -120,7 +120,7 @@ Also border-top:none;
 
 ### Border radius
 border-radius:20px; adds curve to all 4 corners <br>
-border-radius: 20px 40px opposite corners <br>
+border-radius: 20px 40px 1st and third opposite corners <br>
 border-radius: 10px 20px 30px 40px all different <br> <br>
 border-radius: 20px / 100px;  This does all for corners and each time the box is 20px wide and 100px tall from which to draw the circle
 border-radius: 20px 30px 40px 50px / 100px 200px first(20px) and third(40px) get height of 100px and the other two get 200px
