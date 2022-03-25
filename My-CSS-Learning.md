@@ -124,3 +124,27 @@ border-radius: 20px 40px 1st and third opposite corners <br>
 border-radius: 10px 20px 30px 40px all different <br> <br>
 border-radius: 20px / 100px;  This does all for corners and each time the box is 20px wide and 100px tall from which to draw the circle
 border-radius: 20px 30px 40px 50px / 100px 200px first(20px) and third(40px) get height of 100px and the other two get 200px
+
+### Pseudo Class vs Pseudo Elements
+Special condition that applies to the element for it to apply.  Existing element that's having some change done to it under some condition e.g. when hovered over
+
+####Pseudo class
+```css
+:hover
+:active
+:link etc etc
+
+p:hover  changes paragraph when hovering
+
+input: optional{
+margin: 2rem;
+}
+input: checked{
+margin: 4rem
+}
+```
+
+####Pseudo Elements
+Creates content
+
+![image](https://user-images.githubusercontent.com/72265437/160113581-8d4cc609-7c06-4645-8f63-db85a920cf9e.png)
