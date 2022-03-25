@@ -174,3 +174,11 @@ The element is removed from the page, the rest of the layout is made.  Then the 
 
 ![image](https://user-images.githubusercontent.com/72265437/160126736-6036c536-4d54-4853-bfe9-21cb7a585bad.png)
 
+In the case below the "top" 50px is applied from the top of the screen
+So there is 1rem of margin and 50px from the top of the screen to push down
+![image](https://user-images.githubusercontent.com/72265437/160146669-b40f2869-363b-4859-8848-4f0ac28967c6.png)
+
+With, if you use the top/bottom/right/left that makes absolute behave differently to relative. <br>
+With absolute you can affect the size of the box because you are shifting the box relative to the top/bottom/side of the screen (with relative, you are moving it relative to its original position)  
+![image](https://user-images.githubusercontent.com/72265437/160147698-86e01033-b167-4545-9692-621cb6fb813a.png)
+
