@@ -161,3 +161,16 @@ If you want to access the first element in .main (which is not a child but a dif
 
 ## Skip ahead to No23 
 ### Understanding CSS Position
+
+position:  static|absolute|relative|fixed|sticky <br>
+
+#### Relative
+Changing the position to relative allows you to move the element around relative to it's original position leaving the original space where it was...
+![image](https://user-images.githubusercontent.com/72265437/160124240-b1266b20-ac52-441a-aa9e-15125cf0936d.png)
+
+#### Absolute
+Shrinks down to the size of its content.  You also lose any reference to anything else. <br>
+The element is removed from the page, the rest of the layout is made.  Then the Absolute element is put back.
+
+![image](https://user-images.githubusercontent.com/72265437/160126736-6036c536-4d54-4853-bfe9-21cb7a585bad.png)
+
