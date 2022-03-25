@@ -200,3 +200,8 @@ Remember with absolute the element gets removed and put back on after the layout
 
 The inside box element is set to absolute and the outside relative.  The box gets connected to the main as you move left:15rem
 ![image](https://user-images.githubusercontent.com/72265437/160158896-41babba2-a4e5-47b6-8b83-abe354f3635e.png)
+
+Below the absolute element abs was added as a pseudo element.  <br>
+When you change the relative position of the footer, the absolute element moves with it.<br>  
+It's in the top left corner because of top:0 left:0
+![image](https://user-images.githubusercontent.com/72265437/160159630-853dc4ed-7cf1-40e7-a0a2-dd960d28c0b9.png)
