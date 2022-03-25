@@ -189,4 +189,14 @@ Fixed is the same as absolute except that when you scroll with the mouse, it mai
 Sticky is like fixed but stays on the screen within a certain area before it disappears.
 
 #### Static
-Static is the default position
+Static is the default position.  e.g.Margin-top: 5rem just pushes it down and everything that's below it
+
+### Position Sticky
+![image](https://user-images.githubusercontent.com/72265437/160152154-0bac216c-5c27-4a85-b335-28970ac06aee.png)
+
+### Combining position Relative and Absolute
+With absolute the elements below shift up to fill the empty space<br>
+Remember with absolute the element gets removed and put back on after the layout has been made
+
+The inside box element is set to absolute and the outside relative.  The box gets connected to the main as you move left:15rem
+![image](https://user-images.githubusercontent.com/72265437/160158896-41babba2-a4e5-47b6-8b83-abe354f3635e.png)
