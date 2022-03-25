@@ -182,3 +182,11 @@ With, if you use the top/bottom/right/left that makes absolute behave differentl
 With absolute you can affect the size of the box because you are shifting the box relative to the top/bottom/side of the screen (with relative, you are moving it relative to its original position)  
 ![image](https://user-images.githubusercontent.com/72265437/160147698-86e01033-b167-4545-9692-621cb6fb813a.png)
 
+#### Fixed
+Fixed is the same as absolute except that when you scroll with the mouse, it maintains its position relative to the top corner of the viewable area.
+
+#### Sticky 
+Sticky is like fixed but stays on the screen within a certain area before it disappears.
+
+#### Static
+Static is the default position
