@@ -128,7 +128,7 @@ border-radius: 20px 30px 40px 50px / 100px 200px first(20px) and third(40px) get
 ### Pseudo Class vs Pseudo Elements
 Special condition that applies to the element for it to apply.  Existing element that's having some change done to it under some condition e.g. when hovered over
 
-####Pseudo class
+#### Pseudo class
 ```css
 :hover
 :active
@@ -144,7 +144,20 @@ margin: 4rem
 }
 ```
 
-####Pseudo Elements
+#### Pseudo Elements
 Creates content
 
 ![image](https://user-images.githubusercontent.com/72265437/160113581-8d4cc609-7c06-4645-8f63-db85a920cf9e.png)
+
+###  :nth Child Selector
+Editing elements using css when there is not a class or an id in the html
+
+![image](https://user-images.githubusercontent.com/72265437/160117585-e34f119e-21cb-464e-a4fb-6aa310cb8694.png)
+
+If you want to access the first element in .main (which is not a child but a different type)...
+
+![image](https://user-images.githubusercontent.com/72265437/160118140-db58de95-4631-4144-88b0-d55254fd8810.png)
+
+
+## Skip ahead to No23 
+### Understanding CSS Position
