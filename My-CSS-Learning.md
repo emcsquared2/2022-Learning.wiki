@@ -223,3 +223,8 @@ Shorthand.... columns 2 250px<br><br>
 column-rule: 1px red .... puts a red | between columns<br>
 ![image](https://user-images.githubusercontent.com/72265437/160828454-5bb263e7-aca7-4260-8f3d-1e5dc60c7ebf.png)
 
+If you want the heading to go across the columns then use column-span
+![image](https://user-images.githubusercontent.com/72265437/160829017-3ad4147e-f162-41f0-ba06-6ee46855e5bd.png)
+
+![image](https://user-images.githubusercontent.com/72265437/160829186-71b9b398-88b8-4d94-9607-b4cae8274df4.png)
+
