@@ -209,3 +209,17 @@ It's in the top left corner because of top:0 left:0
 ### CSS Backgrounds
 This bit was quite tricky.  I will refer back to this when I come to working with backgrounds
 ![image](https://user-images.githubusercontent.com/72265437/160801959-503fc192-6a67-4281-bcdc-62a082c559f0.png)
+
+
+### Columns
+column-count sets the number of columns<br>
+column-width sets the minimum width before resuming back to a paragraph
+![image](https://user-images.githubusercontent.com/72265437/160827343-8fc40ee8-169d-4ad5-bd09-9f986a18d6e7.png)
+
+column-count: 2;<br>
+column-width: 250px;<br>
+Shorthand.... columns 2 250px<br><br>
+
+column-rule: 1px red .... puts a red | between columns<br>
+![image](https://user-images.githubusercontent.com/72265437/160828454-5bb263e7-aca7-4260-8f3d-1e5dc60c7ebf.png)
+
