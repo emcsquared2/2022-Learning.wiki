@@ -205,3 +205,7 @@ Below the absolute element abs was added as a pseudo element.  <br>
 When you change the relative position of the footer, the absolute element moves with it.<br>  
 It's in the top left corner because of top:0 left:0
 ![image](https://user-images.githubusercontent.com/72265437/160159630-853dc4ed-7cf1-40e7-a0a2-dd960d28c0b9.png)
+
+### CSS Backgrounds
+This bit was quite tricky.  I will refer back to this when I come to working with backgrounds
+![image](https://user-images.githubusercontent.com/72265437/160801959-503fc192-6a67-4281-bcdc-62a082c559f0.png)
