@@ -228,3 +228,11 @@ If you want the heading to go across the columns then use column-span
 
 ![image](https://user-images.githubusercontent.com/72265437/160829186-71b9b398-88b8-4d94-9607-b4cae8274df4.png)
 
+### Variables
+Here the --COLOR variable has been created to store the cornflowerblue color.
+![image](https://user-images.githubusercontent.com/72265437/160835679-3c0e492e-cae9-44b6-a1b4-2d44b291b9ff.png)
+Below the inline style overrides the value that comes from the :root/the top/the parent/the document<br>
+
+
+![image](https://user-images.githubusercontent.com/72265437/160836802-1b6a078d-d7fc-4877-84f0-33671b266b10.png)
+
