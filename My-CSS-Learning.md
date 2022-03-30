@@ -230,9 +230,14 @@ If you want the heading to go across the columns then use column-span
 
 ### Variables
 Here the --COLOR variable has been created to store the cornflowerblue color.
+
 ![image](https://user-images.githubusercontent.com/72265437/160835679-3c0e492e-cae9-44b6-a1b4-2d44b291b9ff.png)
 Below the inline style overrides the value that comes from the :root/the top/the parent/the document<br>
 
-
 ![image](https://user-images.githubusercontent.com/72265437/160836802-1b6a078d-d7fc-4877-84f0-33671b266b10.png)
 
+We can run script using an event listener to change the color variables in JS.
+When the DOM content is loaded<br>  
+let html = document.documentElement;  (The document element is the html tag/:root - if we wanted the body tag it would be document.body)<br>
+Then use the setProperty method (property name followed by the value to set it to)
+![image](https://user-images.githubusercontent.com/72265437/160838411-62752a09-cf80-4c65-92ce-2dc9effb471b.png)
