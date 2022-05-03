@@ -25,8 +25,8 @@
 ***
 ### PROJECT WEEKS
 
-### Week 5
-[Cycle 1 - Week 5 (Beginning Mon 21st Feb)](https://github.com/emcsquared2/2022-Learning/wiki/Week-5-&-6-(Beginning-Jan-21st)---Project-Week-1)
+### Week 5 & 6
+[Cycle 1 - Week 5 & 6 (Beginning Mon 21st Feb)](https://github.com/emcsquared2/2022-Learning/wiki/Week-5-&-6-(Beginning-Jan-21st)---Project-Week-1)
 
-### week 6 
-[Cycle 2 - Week 6 (Beginning Mon 25th April)]
+### week 7 
+[Cycle 2 - Week 7 (Beginning Mon 25th April)](https://github.com/emcsquared2/2022-Learning/wiki/Week-7-(Beginning-25th-April)-Project-Week-2)
