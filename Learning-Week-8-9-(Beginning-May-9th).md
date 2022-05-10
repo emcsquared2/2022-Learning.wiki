@@ -1,4 +1,4 @@
-## Week 8/9 (Beginning May 3rd)   Learning Week   Cycle 7
+## Week 8/9 (Beginning May 9th)   Learning Week   Cycle 7
 
 ### GCSE Computer Science
 
