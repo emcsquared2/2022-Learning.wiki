@@ -27,11 +27,19 @@ You would get a reference error
 ***
 
 ### Professor Steve
-
-
+Introduction to Functions <br>
+Function Parameters
+Return Statement 
+ES6 arrow functions
+Global scope vs local scope
+Hoisting
 
 #### Takeaway learning 
-
+Revision of concepts already met <br>
+When a function declaration is called, you can call the function above the function itself because the function declaration is "hoisted" to the top of the page<br>
+Function expressions are viewed as variables and therefore the variable is hoisted to the top of the page but only as undefined.<br>
+So the browser knows its there but it will return undefined until the value of the function expression has been read<br>
+So you have to call the function AFTER a function expression has been written.
 ***
 
 
