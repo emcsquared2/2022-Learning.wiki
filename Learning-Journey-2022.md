@@ -25,7 +25,7 @@
 
 ### Week 8/9
 
-[Cycle 7 - Week 8/9 (Beginning 3rd May)](https://github.com/emcsquared2/2022-Learning/wiki/Learning-Week-8-9-(Beginning-May-3rd))
+[Cycle 7 - Week 8/9 (Beginning 3rd May)](https://github.com/emcsquared2/2022-Learning/wiki/Learning-Week-8-9-(Beginning-May-9th))
 
 ***
 ### PROJECT WEEKS
