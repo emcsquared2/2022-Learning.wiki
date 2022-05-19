@@ -60,7 +60,8 @@ var Ghost = function() {
   this.color = ["white","yellow","purple","red"][Math.floor(Math.random() * 4)];
 };
 ```
-I still don't understand how var Ghost can create a class.  I need to 
+I still don't understand how var Ghost can create a class. <br>
+I get how the this.color key.value pair is created using the random selection from the arrray but not the class bit.  Will have to do some more learning. 
 ***
 
 ### JS Practice
