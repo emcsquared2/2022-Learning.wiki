@@ -54,6 +54,7 @@ So you have to call the function AFTER a function expression has been written.
 
 #### My Solution
 I got stuck!<br>
+Community solution...<br>
 ```js
 var Ghost = function() {
   this.color = ["white","yellow","purple","red"][Math.floor(Math.random() * 4)];
