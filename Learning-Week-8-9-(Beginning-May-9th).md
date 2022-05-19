@@ -45,10 +45,21 @@ So you have to call the function AFTER a function expression has been written.
 
 ### Codewars Exercise (Level 8)
 
+* Color Ghost
+* Create a class Ghost
+* Ghost objects are instantiated without any arguments.
+* Ghost objects are given a random color attribute of "white" or "yellow" or "purple" or "red" when instantiated
+* ghost = new Ghost();
+* ghost.color //=> "white" or "yellow" or "purple" or "red"
 
 #### My Solution
-
-
+I got stuck!<br>
+```js
+var Ghost = function() {
+  this.color = ["white","yellow","purple","red"][Math.floor(Math.random() * 4)];
+};
+```
+I still don't understand how var Ghost can create a class.  I need to 
 ***
 
 ### JS Practice
