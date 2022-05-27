@@ -94,6 +94,17 @@ rover.speak();
 //I am a Lab
 //My trainer is Terry
 ```
+
+The super keyword allows us to use the properties/methods of the superclass and add any extra properties to the subclass underneath it.<br>
+***
+### MIMO mobile app
+Object Orientated Programming<br>
+Encapsulation refers to the grouping together of related data and functions in the same object.<br>
+In Functional programming, code is not encapsulated in an object<br>
+
+#### Takeaway learning
+
+***
 ### JS Practice
 
 
