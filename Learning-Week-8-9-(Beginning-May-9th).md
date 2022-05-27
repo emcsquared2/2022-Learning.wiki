@@ -89,6 +89,10 @@ class Dog extends Animal {
 }
 var rover = new Dog("Lab", "Terry");
 rover.speak();
+
+//OUTPUT 
+//I am a Lab
+//My trainer is Terry
 ```
 ### JS Practice
 
