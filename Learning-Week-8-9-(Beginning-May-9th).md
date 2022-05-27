@@ -64,6 +64,32 @@ I still don't understand how var Ghost can create a class. <br>
 I get how the this.color key.value pair is created using the random selection from the arrray but not the class bit.  Will have to do some more learning. 
 ***
 
+### MIMO mobile app
+Classes
+
+#### Takeaway learning
+```js
+class Animal {
+contructor(name) {
+this.name = name;
+}
+speak() {
+console.log("I am a " + this.name);
+}
+}
+class Dog extends Animal {
+ constructor(name, trainer) {
+  super(name);
+  this.trainer = trainer;
+ }
+ speak() {
+ super.speak();
+ console.log("My trainer is " + this.trainer);
+}
+}
+var rover = new Dog("Lab", "Terry");
+rover.speak();
+```
 ### JS Practice
 
 
